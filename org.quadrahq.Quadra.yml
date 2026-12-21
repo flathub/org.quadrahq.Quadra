@@ -43,5 +43,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/QuadraHQ/quadra.git
-        commit: b115803366d7ddb9d1789d3cf80b883796d1230f
+        commit: c96fbe0e1ed11bcb4093b0c7a1606b388c2a4f4d
       - cargo-sources.json
